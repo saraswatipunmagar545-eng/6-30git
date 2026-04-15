@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="https://google.com/search"target="_blank" method="get">
+        <input type="text" name="q">
+        <button>Google Search</button>
+
+    
+    <form action="https://www.youtube.com/results" target="_blank" method="get">
+        <input type="text" name="search_query">
+        <button>Search</button>
+    </form>
+    <form>
+      Courses:  <input type="text" name ="courses" list="Courses_list">
+        <datalist id="Courses_list">
+            <option>Web Desinging </option>
+            <option>Web Developement</option>
+            <option>Mern</option>
+            <option>Java</option>
+        </datalist>
+        <hr>
+        Food
+        <hr>
+        <section name="food" multliple size="6">
+            <optgroup label="Veg">
+                <option>Potato</option><option>tomato</option>
+            </optgroup>
+            <optgroup label="fruits">
+                <option>apple</option><option>orange</option>
+            </optgroup>
+        </section>
+        
+        <hr>
+        color:<input type="color" name="color">
+        <hr>
+        Date:<input type="date" name="date">
+        <hr>
+        Time:<input type="time" name="time">
+        <hr>
+        Date&time:<input type="datetime-local" name="datetime">
+        <hr>
+        Url:<input type="Url" name="Url">
+        <hr>
+        Range:<input type="range" name="price" min="0" max="200">
+        <hr>
+checkbox<input type="checkbox" name="courses1"value="mern">Mern
+<input type="checkbox" name="courses1" value="Webdesign">Fronted
+<hr>
+Image:<input type="file" name="photo" accept="image/*">
+<hr>
+Placeholder<input type="text" name="n1" placeholder="Enter your full name">
+<hr>
+required<input type="text"name="n2" required>
+<hr>
+value and readonly<input type="text" name="n3" value="yamuna"readonly">
+<hr>
+<input type="image"name="" src="" width="50">
+<input type="reset">
+<input type="submit">
+<button>send</button>
+
+    </form>
+    
+</body>
+</html>
